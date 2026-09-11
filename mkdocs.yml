@@ -1,3 +1,20 @@
 site_name: ZD Documentation Portal
 theme:
    name: readthedocs
+
+nav:
+   - Home: index.md
+
+   - Projects:
+      - ZD Documentation Portal:
+         - Homepage: Projects/ZD_Documentation_Portal/Homepage.md
+         - NasHosting: Projects/ZD_Documentation_Portal/NasHosting.md
+      - Springboot Microservice Template:
+         - Getting Started: Projects/Springboot_Microservice_Template/GettingStarted.md
+         - Architecture: Projects/Springboot_Microservice_Template/Architecture.md
+         - Preconfigured Features: Projects/Springboot_Microservice_Template/PreconfiguredFeatures.md
+         - Docker: Projects/Springboot_Microservice_Template/Docker.md
+         - Github Actions: Projects/Springboot_Microservice_Template/GithubActions.md
+
+   - Standards:
+      - Springboot: Standards/Springboot-Standards.md
