@@ -15,6 +15,10 @@ nav:
          - Preconfigured Features: Projects/Springboot_Microservice_Template/PreconfiguredFeatures.md
          - Docker: Projects/Springboot_Microservice_Template/Docker.md
          - Github Actions: Projects/Springboot_Microservice_Template/GithubActions.md
+      - Kingcade Home Labs:
+         - Homepage: Projects/Kingcade_Home_Labs/Homepage.md
+         - Taking New App Online With Protection: Projects/Kingcade_Home_Labs/TakingNewAppOnlineWithAuth.md
+         - Taking New App Online Fully Public: Projects/Kingcade_Home_Labs/TakingNewAppOnlinePublic.md
 
    - Standards:
       - Springboot: Standards/Springboot-Standards.md
